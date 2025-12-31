@@ -1,0 +1,238 @@
+
+
+*Interfaces Chauffeur – Mode sombre*
+
+---
+
+## 1️⃣ Écran **Login – Welcome Driver**
+
+### Objectif
+
+Permettre au chauffeur de s’authentifier rapidement et d’accéder à son espace de livraison.
+
+### Structure UI
+
+* **Header**
+
+  * Logo / nom de l’application : **SwiftRoute**
+  * Icône paramètres (en haut à droite)
+
+* **Titre principal**
+
+  * `Drive with us`
+  * Sous-texte : *Start your journey*
+
+* **Bloc d’authentification**
+
+  * Champ **Email**
+  * Champ **Password**
+  * Lien **Forgot Password?**
+
+* **Bouton principal**
+
+  * `Secure Login` (vert, pleine largeur)
+
+* **Authentification sociale**
+
+  * Bouton **Google**
+  * Bouton **Apple**
+
+* **Lien secondaire**
+
+  * `Create Account / Register`
+
+### UX
+
+* Interface centrée
+* Contraste élevé (fond sombre, actions vertes)
+* Pensée pour une utilisation rapide en mobilité
+
+---
+
+## 2️⃣ Écran **Dashboard – Current Mission**
+
+### Objectif
+
+Afficher la mission active et les informations essentielles de livraison.
+
+### Structure UI
+
+* **Header**
+
+  * Salutation : `Good Morning, Alex`
+  * Statut : `Online`
+  * Bouton `Break`
+
+* **Carte mission en cours**
+
+  * ID livraison : `#A3521`
+  * Statut : `In Transit`
+  * Adresse de destination
+  * Temps estimé
+  * Bouton **Navigate**
+
+* **Section Quick Actions**
+
+  * Boutons rapides :
+
+    * Call Client
+    * Message
+    * Report Issue
+
+* **Informations supplémentaires**
+
+  * Distance restante
+  * Priorité
+  * Type de livraison
+
+### UX
+
+* Carte dominante
+* Informations hiérarchisées
+* Actions accessibles à une main
+
+---
+
+## 3️⃣ Écran **Delivery Details – Status in Transit**
+
+### Objectif
+
+Détailler l’état de la livraison en cours avec progression et contacts.
+
+### Structure UI
+
+* **Carte Google Maps intégrée**
+
+  * Itinéraire visible
+  * Position actuelle
+
+* **Bloc Status**
+
+  * `Status: In Transit`
+  * Barre de progression
+
+* **Bloc Client**
+
+  * Nom du client
+  * Adresse complète
+  * Boutons :
+
+    * Call
+    * Message
+
+* **Bouton principal**
+
+  * `Slide to Complete`
+
+### UX
+
+* Orientation action
+* Focus sur la progression
+* Feedback visuel clair
+
+---
+
+## 4️⃣ Écran **Proof of Delivery**
+
+### Objectif
+
+Valider officiellement la livraison avec preuve légale.
+
+### Structure UI
+
+* **Header**
+
+  * Titre : `Proof of Delivery`
+  * Bouton `Cancel`
+
+* **Bloc Livraison**
+
+  * Delivery ID
+  * Icône de localisation
+
+* **Signature Client**
+
+  * Zone tactile : `Sign with finger`
+
+* **Preuve de livraison**
+
+  * Upload photo
+  * Aperçu miniature
+
+* **Notes**
+
+  * Champ texte libre : `Delivery Notes`
+
+* **Bouton principal**
+
+  * `Confirm Delivery`
+
+### UX
+
+* Process sécurisé
+* Interface guidée
+* Prévention des erreurs (validation requise)
+
+---
+
+## 5️⃣ Écran **Navigation – Live Route**
+
+### Objectif
+
+Guider le chauffeur en temps réel vers la destination.
+
+### Structure UI
+
+* **Carte plein écran**
+
+  * Itinéraire en vert
+  * Point de départ et destination
+
+* **Top Bar**
+
+  * Nom de la rue : `Main St`
+  * Distance restante
+  * Temps estimé
+
+* **Alertes trafic**
+
+  * Message : `Accident detected ahead`
+  * Suggestion de ralentissement
+
+* **Actions flottantes**
+
+  * Report Obstacle
+  * Alternate Route
+  * End Trip
+
+### UX
+
+* Immersion totale
+* Lecture rapide
+* Alertes non intrusives
+
+---
+
+## 🎯 Synthèse fonctionnelle
+
+| Écran             | Rôle                         |
+| ----------------- | ---------------------------- |
+| Login             | Authentification chauffeur   |
+| Dashboard         | Vue globale & mission active |
+| Delivery Details  | Suivi détaillé               |
+| Proof of Delivery | Validation légale            |
+| Navigation        | Guidage temps réel           |
+
+---
+
+## 📌 Conclusion
+
+Cette application est :
+
+* **Orientée terrain**
+* **Optimisée pour chauffeurs**
+* **Pensée pour la rapidité, la sécurité et la clarté**
+* **Prête pour intégration Flutter + Google Maps + Backend**
+
+---
+
